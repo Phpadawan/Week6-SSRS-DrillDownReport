@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F14B399A-7131-4C87-9E4B-1186C45EF12D}") = "DrillDownReport", "DrillDownReport\DrillDownReport.rptproj", "{9A25198F-5A06-413C-6F49-7C619C50EE00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		DebugLocal|Default = DebugLocal|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9A25198F-5A06-413C-6F49-7C619C50EE00}.Debug|Default.ActiveCfg = Debug
+		{9A25198F-5A06-413C-6F49-7C619C50EE00}.Debug|Default.Build.0 = Debug
+		{9A25198F-5A06-413C-6F49-7C619C50EE00}.Debug|Default.Deploy.0 = Debug
+		{9A25198F-5A06-413C-6F49-7C619C50EE00}.DebugLocal|Default.ActiveCfg = DebugLocal
+		{9A25198F-5A06-413C-6F49-7C619C50EE00}.DebugLocal|Default.Build.0 = DebugLocal
+		{9A25198F-5A06-413C-6F49-7C619C50EE00}.Release|Default.ActiveCfg = Release
+		{9A25198F-5A06-413C-6F49-7C619C50EE00}.Release|Default.Build.0 = Release
+		{9A25198F-5A06-413C-6F49-7C619C50EE00}.Release|Default.Deploy.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A3B7683-CB1B-46C9-9FAF-48B36ADBAE3A}
+	EndGlobalSection
+EndGlobal
